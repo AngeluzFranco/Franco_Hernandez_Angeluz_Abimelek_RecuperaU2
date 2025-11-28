@@ -1,0 +1,33 @@
+name: recupera_u2
+description: Aplicación Flutter de Guía de Plantas con MVVM, Provider y Temas
+
+# Versión de la aplicación
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Provider para gestión de estado
+  provider: ^6.1.1
+
+  # Cupertino Icons para iOS
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linter para seguir buenas prácticas
+  flutter_lints: ^2.0.0
+
+# Configuración de Flutter
+flutter:
+  uses-material-design: true
+
+  # Declarar los assets (archivos JSON)
+  assets:
+    - assets/plantas.json
